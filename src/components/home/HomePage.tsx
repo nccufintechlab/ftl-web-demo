@@ -51,6 +51,8 @@ export function HomePage() {
                 <div className="hero__cta">
                   <a className="btn btn--primary btn--lg" href="https://page.line.me/nccufintechlab"><Icon name="message" /><span data-en="Add LINE Bot" suppressHydrationWarning>加入 LINE Bot</span></a>
                   <a className="btn btn--lg" href={withBasePath("/about/#membership")} data-en="Membership info" suppressHydrationWarning>社員相關資訊</a>
+                  {/* 2026 社團評鑑成果回顧展：靜態頁放在 public/review-2026/ */}
+                  <a className="btn btn--lg" href={withBasePath("/review-2026/")}><Icon name="sparkle" /><span data-en="2026 Review" suppressHydrationWarning>2026 成果回顧展</span></a>
                 </div>
               </div>
               <LogoDraw />
