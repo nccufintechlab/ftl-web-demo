@@ -1,0 +1,431 @@
+{
+ "zones": [
+  {
+   "id": "green",
+   "name": "永續與數位資產",
+   "c": "#0f9a72",
+   "intro": "碳權上鏈、租屋族的太陽能、校園碳帳本與二手 3C 殘值，再加上國債代幣化與 AI 代理的信任問題。這一區的共同目標，是讓減碳與資產的說法都查得到證據。"
+  },
+  {
+   "id": "invest",
+   "name": "投資與資產分析",
+   "c": "#1a56f0",
+   "intro": "NeurIPS Agenthon 與玉山 AI CUP 的實戰、企業土地估值、散戶交易行為健檢，以及企業金融實習。用數據做投資判斷，也把結果與檢討攤開來看。"
+  },
+  {
+   "id": "pay",
+   "name": "支付與信用",
+   "c": "#e2600f",
+   "intro": "押金式自律、跑前預購、出國存錢、共乘分帳、雙幣菜單與青年信用，還有用 AI agents 管社團金流。讓日常的錢花得更省、更安心。"
+  },
+  {
+   "id": "risk",
+   "name": "保險與風控",
+   "c": "#6a4fd8",
+   "intro": "保發申報預檢、理賠文件核對、長輩網銀練習、中小企業異常交易與金融數據品質。重點都在出錯之前先攔下來。"
+  },
+  {
+   "id": "cross",
+   "name": "跨域探索",
+   "c": "#5b6787",
+   "intro": "社群行銷自動化、AI 協作上線的網站、球隊管理平台與 AI 陪讀，金融科技之外的跨域作品。"
+  }
+ ],
+ "posters": [
+  {
+   "code": "P33",
+   "zone": "green",
+   "name": "施宥丞",
+   "en": "Craig",
+   "dept": "科技管理與智慧財產研究所",
+   "project": "一碳究竟 Carbon RWA",
+   "title": "讓每一噸碳權，都能回到權威來源。",
+   "summary": "連結企業、第三方查驗、環境部、碳交所與大眾的碳資產平台。六種角色只簽自己有權簽的事，從送審、交割到註銷都留下可追溯的證據鏈；團隊「碳克車」獲 2026 全國金融科技校園創新創意競賽第一名。",
+   "driveId": "1vYnUamvxIZEmoa5ck5NYOGkuOXAMORQX"
+  },
+  {
+   "code": "P16",
+   "zone": "green",
+   "name": "黨郁勝",
+   "en": "Eason",
+   "dept": "風險管理與保險學系",
+   "project": "一碳究竟：我的一學期",
+   "title": "學風險管理的人，正在學怎麼用科技看懂金融",
+   "summary": "從碳權法規與市場研究切入團隊專案，記錄一學期的時間軸、分工、技能與收穫，以及從風險管理走向金融科技的下一步。",
+   "driveId": "1AZbhrRw1EHb3af2hBSBjX-n8fN_3CG5e"
+  },
+  {
+   "code": "P24",
+   "zone": "green",
+   "name": "楊侑縉",
+   "en": "Afra",
+   "dept": "財政學系",
+   "project": "一碳究竟 One Ton, One Claim",
+   "title": "一噸碳權，真的只被宣告一次嗎？",
+   "summary": "把碳權從核發、交易、註銷到歸屬的官方紀錄上鏈，規則寫進智能合約，再用 AI 標示可疑的漂綠訊號，定位為「證據即服務」。",
+   "driveId": "1211rujCqXkS7usUBjr1tceBxLydimVSw",
+   "points": [
+    "碳權七個狀態上鏈，每一步由權責機關簽章",
+    "智能合約擋下重複上架、註銷後再使用與超額歸屬",
+    "AI 擷取文件、比對公開資料，標示可疑的漂綠案例"
+   ]
+  },
+  {
+   "code": "P05",
+   "zone": "green",
+   "name": "顏子泰",
+   "en": "Eric",
+   "dept": "資訊科學系",
+   "project": "一碳究竟與互動技術",
+   "title": "以資工實作為基礎，探索金融科技與互動技術。",
+   "summary": "參與一碳究竟的產品與 AI 設計及系統實作（ERC-1155、EIP-712 簽章），並介紹畢業專題「環境感知 AI 角色動畫」。",
+   "driveId": "18PQRsWy23rOr2FgW4_bDexSbmkj6qFSV"
+  },
+  {
+   "code": "P06",
+   "zone": "green",
+   "name": "王思問",
+   "en": "Mia",
+   "dept": "陽明交大管理科學系",
+   "project": "數位資產組 PM",
+   "title": "CARBON 一碳究竟｜碳權代幣化平台",
+   "summary": "以數位資產組 PM 的角度，整理碳權平台的四層系統架構與介面原型，並收錄 SMEChain、AWS GenAI Hackathon 等專案經歷。",
+   "driveId": "1iuJzE1tpzRys945ESXp5py1fWifuVJng"
+  },
+  {
+   "code": "P29",
+   "zone": "green",
+   "name": "朱廷翊",
+   "en": "Zuemen",
+   "dept": "資訊管理學系",
+   "project": "區塊鏈 × AI 可驗證信任",
+   "title": "做區塊鏈 × AI 的可驗證信任",
+   "summary": "從數位身分、可信 AI、金流反詐到合約安全的一條信任鏈，串起產業、政策、研究與社群經歷；12/18 將以鏈鏡 ChainLens 參加台北金融科技展。",
+   "driveId": "1biHjkdKTpfi3V8dvYU3MffsXKNRP_a6O"
+  },
+  {
+   "code": "P14",
+   "zone": "green",
+   "name": "陳致安",
+   "en": "Andy",
+   "dept": "資訊管理學系",
+   "project": "小額國債代幣化與 KYA",
+   "title": "用科技能力做出解方，用商業思維說清價值。",
+   "summary": "從 AI 模型、資料分析到系統開發的作品集，下一步研究小額國債代幣化，以及金融機構如何從 KYC 走向「認識 AI 代理」的 KYA。",
+   "driveId": "1kRNL9mB6R9tUvpTaX5LWYHdgkUAqG_gn",
+   "points": [
+    "飛濺溯源：用一張照片回推液體噴濺源頭的三維位置（YOLOv8 搭配物理推算）",
+    "捷運人流預測：34 個月、每月 853 萬筆起訖資料，預測颱風與連假的進站人流",
+    "下一步研究：小額國債代幣化，以及從 KYC 走向認識 AI 代理的 KYA"
+   ]
+  },
+  {
+   "code": "P21",
+   "zone": "green",
+   "name": "何則文",
+   "en": "Wenz",
+   "dept": "日本語文學系",
+   "project": "SunPass 日光存摺",
+   "title": "沒有屋頂，也能擁有太陽能？",
+   "summary": "讓沒有屋頂的租屋族也能小額參與太陽能，結合 AI 發電預測；合規上不賣電、改發回饋，STO 分兩階段推進。",
+   "driveId": "1IUHt3QJfHLJx8sj7qI2P6oRYVYt2tnFw"
+  },
+  {
+   "code": "P15",
+   "zone": "green",
+   "name": "陽浩鈞",
+   "en": "Albert",
+   "dept": "統計學系",
+   "project": "CampusCarbon",
+   "title": "大學喊淨零，學生的碳排算得出來嗎？",
+   "summary": "校園日常碳排帳本與綠色激勵平台：掃碼記錄，用分層抽樣與迴歸推估碳排，再以綠色點數鼓勵減碳。",
+   "driveId": "1jlIdZhcLYgZxMT0km6LiNBpk6vFRwjjo"
+  },
+  {
+   "code": "P13",
+   "zone": "green",
+   "name": "林品毅",
+   "en": "Zach",
+   "dept": "外交學系",
+   "project": "ReValue",
+   "title": "舊手機多放一週，就少賣一點錢",
+   "summary": "循環經濟殘值精算與反向競標平台，幫大學生掌握舊 3C 的合理價格、及早出售；平台只做定價與撮合，不經手貨款。",
+   "driveId": "1I8g_UGSC8ovqZXUhBtm62vXqp35IpXxy"
+  },
+  {
+   "code": "P35",
+   "zone": "invest",
+   "name": "李政翰",
+   "en": "Lobi",
+   "dept": "國際金融碩士學位學程",
+   "project": "NeurIPS Agenthon 2026 Track 2",
+   "title": "使用 AI 代理，預測金融時間序列的機率分布",
+   "summary": "以統計模型為主、LLM 讀央行文件為輔，預測美債殖利率與匯率未來 1～4 個交易日的機率分布；決賽第 15 名（87 隊），練習榜第 9 名（218 隊）。",
+   "driveId": "15eyg-YKZiGVFN0jMEbYpmGRumdfG9TZY"
+  },
+  {
+   "code": "P08",
+   "zone": "invest",
+   "name": "蔡承宏",
+   "en": "Jack",
+   "dept": "資訊管理學系",
+   "project": "AI 選股與穩定幣匯款",
+   "title": "AI 能管錢，也能省錢嗎？",
+   "summary": "玉山 AI CUP 的多 Agent 選股實戰與檢討，加上穩定幣移工匯款的成本試算：以匯款 2 萬元為例，成本從 5.90% 降到約 1.65%。",
+   "driveId": "1tL_1_M1Au3Odb71AlpOxzO7tHFQRJ2pV"
+  },
+  {
+   "code": "P34",
+   "zone": "invest",
+   "name": "李維中",
+   "en": "Willy",
+   "dept": "統計學系",
+   "project": "量化策略和交易信用",
+   "title": "一次初賽實戰、一個新創點子",
+   "summary": "玉山 AI CUP 的 AI 半導體攻守動能策略設計與初賽檢討，以及用 DKIM 驗證交易信件、證明「我不會跑單」的周邊信用護照。",
+   "driveId": "1CfDpboHgfV9YVJ15WCKAaezda3KhKntV"
+  },
+  {
+   "code": "P31",
+   "zone": "invest",
+   "name": "徐晨硯",
+   "en": "Sunny",
+   "dept": "資訊科學系",
+   "project": "主動型 AI 半導體攻守動能交易系統",
+   "title": "讓 AI 成為零幻覺的基金經理人",
+   "summary": "Quant-First、LLM-Reasoning 的三層架構：量化引擎負責選股與配置，LLM 只根據金融指標產出可稽核的決策說明。",
+   "driveId": "1a4TkHIC7B2-k59z6ddA9ISIMrZ5zFC4b"
+  },
+  {
+   "code": "P27",
+   "zone": "invest",
+   "name": "黃宜淨",
+   "en": "Rebecca",
+   "dept": "地政學系",
+   "project": "Corporate Land Value Radar",
+   "title": "財報上 127 億的土地，市場上值多少？",
+   "summary": "用 AI 整合財報、土地持有與市場行情，估算企業土地的市值區間；以台肥南港土地為例，帳面 127 億，估計市值約 370～402 億。",
+   "driveId": "16cd8ULQ9lN8qgs2KO4gQLpG4ow-tEGBr"
+  },
+  {
+   "code": "P32",
+   "zone": "invest",
+   "name": "陳沛云",
+   "en": "Polly",
+   "dept": "財務管理學系",
+   "project": "韭菜體檢 LeekCheck",
+   "title": "你的虧損，是行為造成的？",
+   "summary": "上傳券商對帳單，用行為財務學指標找出追高、攤平、過度交易等習慣，並和「同期改買 0050」比較輸贏。",
+   "driveId": "1uZcYJ53gBM_YeTQ9ffVQupiiW0FXJMId"
+  },
+  {
+   "code": "P02",
+   "zone": "invest",
+   "name": "曾昱翔",
+   "en": "Will",
+   "dept": "金融研究所",
+   "project": "企業金融實習",
+   "title": "從產業研究，走進企業金融。",
+   "summary": "兩段企業金融實習的產業研究、貸後追蹤與洗錢防制審查經驗，以及系學會財務管理與論壇籌辦。",
+   "driveId": "1phPzbQq7dwc7eByUEVJ0xq-tlfKFZFpU"
+  },
+  {
+   "code": "P26",
+   "zone": "pay",
+   "name": "張華軒",
+   "en": "Dalton",
+   "dept": "財政學系",
+   "project": "Pledge 押金式自律",
+   "title": "你的自律，值多少錢？",
+   "summary": "先設目標、押一筆錢，再用定位與專注計時自動驗證；做到一毛不扣，沒做到押金捐給公益團體，避免構成賭博。",
+   "driveId": "1RcP7ayHxasmea0Ohv6SFQrmm25kORrJx"
+  },
+  {
+   "code": "P11",
+   "zone": "pay",
+   "name": "黃哲熏",
+   "en": "Eva",
+   "dept": "國際經營與貿易學系",
+   "project": "RunPlate",
+   "title": "減重最難的不是跑步，是跑完那一餐",
+   "summary": "跑步前先預購健康餐，達標就退回部分款項，用預付加條件式回饋，幫跑者管好跑完的那一餐。",
+   "driveId": "1PpV9MOYaffrTm3oosTI29uH5kDrOU-E3"
+  },
+  {
+   "code": "P28",
+   "zone": "pay",
+   "name": "申惟旻",
+   "en": "Sylvia",
+   "dept": "資訊管理學系",
+   "project": "FlyJar 出國存錢罐",
+   "title": "出國的錢，存好了嗎？",
+   "summary": "依目的地算出要存多少、每月自動存入出國子帳戶，匯率到價時提醒分批換匯，出發前再建議最省的付款方式。",
+   "driveId": "1QQ8XM37dKPnR1KwvaF7kqYrqONVHtBer"
+  },
+  {
+   "code": "P01",
+   "zone": "pay",
+   "name": "吳宗甫",
+   "en": "Dalton",
+   "dept": "外交學系",
+   "project": "FlyShare 飛享支付",
+   "title": "出國很開心，機場接送卻很貴？",
+   "summary": "媒合航班時間相近的旅客共乘機場接送，自動計算分攤車資、由第三方支付處理金流；情境試算每人約省 35%。",
+   "driveId": "1A52PjXGwd5c94OcLdsyFlKC8CuW8sorW"
+  },
+  {
+   "code": "P03",
+   "zone": "pay",
+   "name": "賴昱榤",
+   "en": "Andrew",
+   "dept": "國際經營與貿易學系",
+   "project": "MenuBridge AI",
+   "title": "你與異國料理的橋樑",
+   "summary": "拍下看不懂的外文菜單，AI 翻譯菜色、換算雙幣價格並產生點餐卡；商業模式結合刷卡優惠導流與銀行 App。",
+   "driveId": "1NyMlEGKwcishQKPf_q8CoPS6DjMvkZok"
+  },
+  {
+   "code": "P25",
+   "zone": "pay",
+   "name": "陳若昀",
+   "en": "Zoe",
+   "dept": "財務管理學系",
+   "project": "大戶小芽 DAWHO Seed",
+   "title": "青年動態信用養成與職場無縫金融計畫",
+   "summary": "在學期間用質押開卡累積信用，畢業後憑 Offer 免薪轉解鎖資金；獲永豐銀行策略人才競賽青年共鳴獎。",
+   "driveId": "19eCXLd6rsHfZCtxWPa0tUKvdkCmUHu9v"
+  },
+  {
+   "code": "P20",
+   "zone": "pay",
+   "name": "方澤享",
+   "en": "Frank",
+   "dept": "資訊管理學系",
+   "project": "一個社長，四個 AI 隊友",
+   "title": "一個社長，四個 AI 隊友。",
+   "summary": "四位 Grok Bot agents 分擔記帳、對帳、核銷追蹤與社務分流；判斷與簽核留給人，讓社團金流有跡可循。",
+   "driveId": "1BRSkqmcZyZJFQ2dA1aKcCWXkbct7FAiA"
+  },
+  {
+   "code": "P19",
+   "zone": "risk",
+   "name": "胡祐晟",
+   "en": "Dylan",
+   "dept": "風險管理與保險學系",
+   "project": "保發申報預檢助手",
+   "title": "送件前，就看到保發會看到的錯誤",
+   "summary": "InsurHack 第四屆作品：在保險公司內先跑完申報規則檢核，把錯誤分組交給負責單位修正；AI 只給建議，數字一律由規則引擎重算。",
+   "driveId": "1Uim-ObeRmt51FPw605xw6-ThTCiJhlgf"
+  },
+  {
+   "code": "P10",
+   "zone": "risk",
+   "name": "何昀哲",
+   "en": "Jerry",
+   "dept": "外交學系",
+   "project": "理賠旅程助理",
+   "title": "文件寄出前，就知道哪裡要補。",
+   "summary": "法國巴黎人壽校園黑客松參賽作品：手機拍照逐項核對理賠文件，紅綠燈預檢提醒缺件，把外交與法律背景帶進理賠設計。",
+   "driveId": "1raXcgIfD2WT3raVs9aFHlgTYxM8UFW9d"
+  },
+  {
+   "code": "P07",
+   "zone": "risk",
+   "name": "劉又綺",
+   "en": "Yuki",
+   "dept": "資訊管理學系",
+   "project": "金融科技 × 使用者研究",
+   "title": "先找到被忽略的人，再用證據設計解法。",
+   "summary": "三個代表作：菜錢會說話、理賠旅程助手與 ClaimMate 理賠有伴，每案都從被忽略的使用者與數據出發；曾獲全國金融科技校園創新創意競賽優等。",
+   "driveId": "142-ZMANoad2wd8XQEeiwl83F80RKag59"
+  },
+  {
+   "code": "P30",
+   "zone": "risk",
+   "name": "忻桂宇",
+   "en": "Ellie",
+   "dept": "科技管理與智慧財產研究所",
+   "project": "安心練 Dry Run",
+   "title": "字放大了，長輩還是不敢按「轉帳」",
+   "summary": "在銀行 App 裡加入假錢練習模式，讓長輩反覆練轉帳、繳費與掃碼，並穿插防詐關卡，過關後家人收到進度通知。",
+   "driveId": "1s7WNxs0dKpqVnuktbYwit3UulGWIzUzn"
+  },
+  {
+   "code": "P04",
+   "zone": "risk",
+   "name": "顏睿廷",
+   "en": "Eric",
+   "dept": "統計研究所",
+   "project": "GuardPay",
+   "title": "用統計與機器學習，守住每一筆營收",
+   "summary": "為中小企業設計的異常交易偵測系統，結合時間序列、迴歸分析與 Isolation Forest，找出可疑交易。",
+   "driveId": "1FJ3MWiSZof3onXuXaQzwgX4-iA1bH28C"
+  },
+  {
+   "code": "P23",
+   "zone": "risk",
+   "name": "張學誌",
+   "en": "Johnny",
+   "dept": "統計學系",
+   "project": "DataTrust",
+   "title": "銀行擁有大量數據，但真的能相信這些數據嗎？",
+   "summary": "金融數據信任平台：MissingLens 找資料缺口，DataScore 做品質健檢，DecisionCheck 評估資料不完整對決策的影響。",
+   "driveId": "1omyJE_foI076Nocoor75Vhl0QfuEDV3T"
+  },
+  {
+   "code": "P12",
+   "zone": "risk",
+   "name": "曾尉庭",
+   "en": "Hunter",
+   "dept": "會計學系",
+   "project": "以系統解企業流程",
+   "title": "以系統解企業流程",
+   "summary": "會計 × AI 的實習成果，把覆核時間縮減 95～97%；另有 FloodWise、Finglossa 等作品，以及文化與行銷專案。",
+   "driveId": "1VGguGYAPaZn6Gsze4Sj5kS1TdfV0jmSh"
+  },
+  {
+   "code": "P09",
+   "zone": "cross",
+   "name": "曾定甫",
+   "en": "Dean",
+   "dept": "國際經營與貿易學系",
+   "project": "社群行銷與自動化",
+   "title": "把一篇貼文，變成 180 份報名",
+   "summary": "商院生涯大使、實驗室與國際研究社群的行銷經驗，把重複的社群工作交給自動化，報名人數提高到 2.25 倍。",
+   "driveId": "11QUwkdImnr7WwqDohJGtmerSFt8Tm2cM"
+  },
+  {
+   "code": "P17",
+   "zone": "cross",
+   "name": "謝喆裕",
+   "en": "Eddy",
+   "dept": "財務管理學系",
+   "project": "讓 AI 做對",
+   "title": "會用 AI 的人很多，我負責讓它做對",
+   "summary": "用捷運路線圖串起作品：兩個 AI 協作上線的網站、玉山 AI CUP 的 Agent 基金經理人，以及穩定幣跨境匯款的法規研究。",
+   "driveId": "1m7wla8jpr45Y6rRABMD-xD3E2Moi_4mJ"
+  },
+  {
+   "code": "P18",
+   "zone": "cross",
+   "name": "藍永濬",
+   "en": "Ricky",
+   "dept": "統計研究所",
+   "project": "Team Court 球隊管理平台",
+   "title": "把球隊的日常接起來",
+   "summary": "給學生與業餘球隊的免費平台，把比賽數據、戰術板與情蒐放在同一個地方，已在友誼賽實際使用。",
+   "driveId": "1fEDhtDdIXJltQWkFATM2jH7VxHQ-R27l"
+  },
+  {
+   "code": "P22",
+   "zone": "cross",
+   "name": "陳晏儀",
+   "en": "Chloe",
+   "dept": "國際貿易學系",
+   "project": "你的陪讀伴侶",
+   "title": "專心完，才有人陪你聊。",
+   "summary": "把 AI 角色聊天與互動敘事放進讀書計時器，專注達標才解鎖對話，並自動記錄完成了什麼。",
+   "driveId": "1uZamWEzc5tMTY8ddSYcmUgBYwyuG8Fey"
+  }
+ ]
+}

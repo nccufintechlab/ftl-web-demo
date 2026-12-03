@@ -1,0 +1,86 @@
+# 國立政治大學金融科技創新實驗室（NCCU FinTech Innovation Lab）
+
+> 國立政治大學的金融科技學生組織，簡稱政大金融科技創新實驗室、FTL。由政大商學院金融科技研究中心指導，不分科系與年級（含研究所），以「金融 × 科技 × 產學 × 實作」為主軸。
+
+- 官方網站：https://nccufintechlab.tw/
+- Email：nccufintechlab@gmail.com
+- Instagram / Threads：@nccufintechlab
+- LINE 官方帳號：https://page.line.me/nccufintechlab
+
+## FTL Expo 2026：連結未來 Connect Future
+
+政大金融科技創新實驗室 2026 年度成果展暨金融科技人才交流會。
+
+- 線上展廳：https://nccufintechlab.tw/expo-2026/
+- 時間：2026 年 12 月 9 日（三）18:10 入場，18:40 開始，21:30 散場
+- 地點：N24 台北方舟 1F（台北市南港區市民大道七段 100 號）
+- 主辦：政大金融科技創新實驗室；共同主辦：臺灣區塊鏈愛好者協會；指導單位：政大商學院金融科技研究中心
+- 報名：https://www.accupass.com/event/2611260605301250721080
+- 展出 35 位成員的期末個人海報，分為五大展區。
+
+### 永續與數位資產
+
+碳權上鏈、租屋族的太陽能、校園碳帳本與二手 3C 殘值，再加上國債代幣化與 AI 代理的信任問題。這一區的共同目標，是讓減碳與資產的說法都查得到證據。
+
+- [施宥丞（Craig）｜一碳究竟 Carbon RWA](https://nccufintechlab.tw/expo-2026/%E6%96%BD%E5%AE%A5%E4%B8%9E/)：科技管理與智慧財產研究所。讓每一噸碳權，都能回到權威來源。 連結企業、第三方查驗、環境部、碳交所與大眾的碳資產平台。六種角色只簽自己有權簽的事，從送審、交割到註銷都留下可追溯的證據鏈；團隊「碳克車」獲 2026 全國金融科技校園創新創意競賽第一名。
+- [黨郁勝（Eason）｜一碳究竟：我的一學期](https://nccufintechlab.tw/expo-2026/%E9%BB%A8%E9%83%81%E5%8B%9D/)：風險管理與保險學系。學風險管理的人，正在學怎麼用科技看懂金融 從碳權法規與市場研究切入團隊專案，記錄一學期的時間軸、分工、技能與收穫，以及從風險管理走向金融科技的下一步。
+- [楊侑縉（Afra）｜一碳究竟 One Ton, One Claim](https://nccufintechlab.tw/expo-2026/%E6%A5%8A%E4%BE%91%E7%B8%89/)：財政學系。一噸碳權，真的只被宣告一次嗎？ 把碳權從核發、交易、註銷到歸屬的官方紀錄上鏈，規則寫進智能合約，再用 AI 標示可疑的漂綠訊號，定位為「證據即服務」。
+- [顏子泰（Eric）｜一碳究竟與互動技術](https://nccufintechlab.tw/expo-2026/%E9%A1%8F%E5%AD%90%E6%B3%B0/)：資訊科學系。以資工實作為基礎，探索金融科技與互動技術。 參與一碳究竟的產品與 AI 設計及系統實作（ERC-1155、EIP-712 簽章），並介紹畢業專題「環境感知 AI 角色動畫」。
+- [王思問（Mia）｜數位資產組 PM](https://nccufintechlab.tw/expo-2026/%E7%8E%8B%E6%80%9D%E5%95%8F/)：陽明交大管理科學系。CARBON 一碳究竟｜碳權代幣化平台 以數位資產組 PM 的角度，整理碳權平台的四層系統架構與介面原型，並收錄 SMEChain、AWS GenAI Hackathon 等專案經歷。
+- [朱廷翊（Zuemen）｜區塊鏈 × AI 可驗證信任](https://nccufintechlab.tw/expo-2026/%E6%9C%B1%E5%BB%B7%E7%BF%8A/)：資訊管理學系。做區塊鏈 × AI 的可驗證信任 從數位身分、可信 AI、金流反詐到合約安全的一條信任鏈，串起產業、政策、研究與社群經歷；12/18 將以鏈鏡 ChainLens 參加台北金融科技展。
+- [陳致安（Andy）｜小額國債代幣化與 KYA](https://nccufintechlab.tw/expo-2026/%E9%99%B3%E8%87%B4%E5%AE%89/)：資訊管理學系。用科技能力做出解方，用商業思維說清價值。 從 AI 模型、資料分析到系統開發的作品集，下一步研究小額國債代幣化，以及金融機構如何從 KYC 走向「認識 AI 代理」的 KYA。
+- [何則文（Wenz）｜SunPass 日光存摺](https://nccufintechlab.tw/expo-2026/%E4%BD%95%E5%89%87%E6%96%87/)：日本語文學系。沒有屋頂，也能擁有太陽能？ 讓沒有屋頂的租屋族也能小額參與太陽能，結合 AI 發電預測；合規上不賣電、改發回饋，STO 分兩階段推進。
+- [陽浩鈞（Albert）｜CampusCarbon](https://nccufintechlab.tw/expo-2026/%E9%99%BD%E6%B5%A9%E9%88%9E/)：統計學系。大學喊淨零，學生的碳排算得出來嗎？ 校園日常碳排帳本與綠色激勵平台：掃碼記錄，用分層抽樣與迴歸推估碳排，再以綠色點數鼓勵減碳。
+- [林品毅（Zach）｜ReValue](https://nccufintechlab.tw/expo-2026/%E6%9E%97%E5%93%81%E6%AF%85/)：外交學系。舊手機多放一週，就少賣一點錢 循環經濟殘值精算與反向競標平台，幫大學生掌握舊 3C 的合理價格、及早出售；平台只做定價與撮合，不經手貨款。
+
+### 投資與資產分析
+
+NeurIPS Agenthon 與玉山 AI CUP 的實戰、企業土地估值、散戶交易行為健檢，以及企業金融實習。用數據做投資判斷，也把結果與檢討攤開來看。
+
+- [李政翰（Lobi）｜NeurIPS Agenthon 2026 Track 2](https://nccufintechlab.tw/expo-2026/%E6%9D%8E%E6%94%BF%E7%BF%B0/)：國際金融碩士學位學程。使用 AI 代理，預測金融時間序列的機率分布 以統計模型為主、LLM 讀央行文件為輔，預測美債殖利率與匯率未來 1～4 個交易日的機率分布；決賽第 15 名（87 隊），練習榜第 9 名（218 隊）。
+- [蔡承宏（Jack）｜AI 選股與穩定幣匯款](https://nccufintechlab.tw/expo-2026/%E8%94%A1%E6%89%BF%E5%AE%8F/)：資訊管理學系。AI 能管錢，也能省錢嗎？ 玉山 AI CUP 的多 Agent 選股實戰與檢討，加上穩定幣移工匯款的成本試算：以匯款 2 萬元為例，成本從 5.90% 降到約 1.65%。
+- [李維中（Willy）｜量化策略和交易信用](https://nccufintechlab.tw/expo-2026/%E6%9D%8E%E7%B6%AD%E4%B8%AD/)：統計學系。一次初賽實戰、一個新創點子 玉山 AI CUP 的 AI 半導體攻守動能策略設計與初賽檢討，以及用 DKIM 驗證交易信件、證明「我不會跑單」的周邊信用護照。
+- [徐晨硯（Sunny）｜主動型 AI 半導體攻守動能交易系統](https://nccufintechlab.tw/expo-2026/%E5%BE%90%E6%99%A8%E7%A1%AF/)：資訊科學系。讓 AI 成為零幻覺的基金經理人 Quant-First、LLM-Reasoning 的三層架構：量化引擎負責選股與配置，LLM 只根據金融指標產出可稽核的決策說明。
+- [黃宜淨（Rebecca）｜Corporate Land Value Radar](https://nccufintechlab.tw/expo-2026/%E9%BB%83%E5%AE%9C%E6%B7%A8/)：地政學系。財報上 127 億的土地，市場上值多少？ 用 AI 整合財報、土地持有與市場行情，估算企業土地的市值區間；以台肥南港土地為例，帳面 127 億，估計市值約 370～402 億。
+- [陳沛云（Polly）｜韭菜體檢 LeekCheck](https://nccufintechlab.tw/expo-2026/%E9%99%B3%E6%B2%9B%E4%BA%91/)：財務管理學系。你的虧損，是行為造成的？ 上傳券商對帳單，用行為財務學指標找出追高、攤平、過度交易等習慣，並和「同期改買 0050」比較輸贏。
+- [曾昱翔（Will）｜企業金融實習](https://nccufintechlab.tw/expo-2026/%E6%9B%BE%E6%98%B1%E7%BF%94/)：金融研究所。從產業研究，走進企業金融。 兩段企業金融實習的產業研究、貸後追蹤與洗錢防制審查經驗，以及系學會財務管理與論壇籌辦。
+
+### 支付與信用
+
+押金式自律、跑前預購、出國存錢、共乘分帳、雙幣菜單與青年信用，還有用 AI agents 管社團金流。讓日常的錢花得更省、更安心。
+
+- [張華軒（Dalton）｜Pledge 押金式自律](https://nccufintechlab.tw/expo-2026/%E5%BC%B5%E8%8F%AF%E8%BB%92/)：財政學系。你的自律，值多少錢？ 先設目標、押一筆錢，再用定位與專注計時自動驗證；做到一毛不扣，沒做到押金捐給公益團體，避免構成賭博。
+- [黃哲熏（Eva）｜RunPlate](https://nccufintechlab.tw/expo-2026/%E9%BB%83%E5%93%B2%E7%86%8F/)：國際經營與貿易學系。減重最難的不是跑步，是跑完那一餐 跑步前先預購健康餐，達標就退回部分款項，用預付加條件式回饋，幫跑者管好跑完的那一餐。
+- [申惟旻（Sylvia）｜FlyJar 出國存錢罐](https://nccufintechlab.tw/expo-2026/%E7%94%B3%E6%83%9F%E6%97%BB/)：資訊管理學系。出國的錢，存好了嗎？ 依目的地算出要存多少、每月自動存入出國子帳戶，匯率到價時提醒分批換匯，出發前再建議最省的付款方式。
+- [吳宗甫（Dalton）｜FlyShare 飛享支付](https://nccufintechlab.tw/expo-2026/%E5%90%B3%E5%AE%97%E7%94%AB/)：外交學系。出國很開心，機場接送卻很貴？ 媒合航班時間相近的旅客共乘機場接送，自動計算分攤車資、由第三方支付處理金流；情境試算每人約省 35%。
+- [賴昱榤（Andrew）｜MenuBridge AI](https://nccufintechlab.tw/expo-2026/%E8%B3%B4%E6%98%B1%E6%A6%A4/)：國際經營與貿易學系。你與異國料理的橋樑 拍下看不懂的外文菜單，AI 翻譯菜色、換算雙幣價格並產生點餐卡；商業模式結合刷卡優惠導流與銀行 App。
+- [陳若昀（Zoe）｜大戶小芽 DAWHO Seed](https://nccufintechlab.tw/expo-2026/%E9%99%B3%E8%8B%A5%E6%98%80/)：財務管理學系。青年動態信用養成與職場無縫金融計畫 在學期間用質押開卡累積信用，畢業後憑 Offer 免薪轉解鎖資金；獲永豐銀行策略人才競賽青年共鳴獎。
+- [方澤享（Frank）｜一個社長，四個 AI 隊友](https://nccufintechlab.tw/expo-2026/%E6%96%B9%E6%BE%A4%E4%BA%AB/)：資訊管理學系。一個社長，四個 AI 隊友。 四位 Grok Bot agents 分擔記帳、對帳、核銷追蹤與社務分流；判斷與簽核留給人，讓社團金流有跡可循。
+
+### 保險與風控
+
+保發申報預檢、理賠文件核對、長輩網銀練習、中小企業異常交易與金融數據品質。重點都在出錯之前先攔下來。
+
+- [胡祐晟（Dylan）｜保發申報預檢助手](https://nccufintechlab.tw/expo-2026/%E8%83%A1%E7%A5%90%E6%99%9F/)：風險管理與保險學系。送件前，就看到保發會看到的錯誤 InsurHack 第四屆作品：在保險公司內先跑完申報規則檢核，把錯誤分組交給負責單位修正；AI 只給建議，數字一律由規則引擎重算。
+- [何昀哲（Jerry）｜理賠旅程助理](https://nccufintechlab.tw/expo-2026/%E4%BD%95%E6%98%80%E5%93%B2/)：外交學系。文件寄出前，就知道哪裡要補。 法國巴黎人壽校園黑客松參賽作品：手機拍照逐項核對理賠文件，紅綠燈預檢提醒缺件，把外交與法律背景帶進理賠設計。
+- [劉又綺（Yuki）｜金融科技 × 使用者研究](https://nccufintechlab.tw/expo-2026/%E5%8A%89%E5%8F%88%E7%B6%BA/)：資訊管理學系。先找到被忽略的人，再用證據設計解法。 三個代表作：菜錢會說話、理賠旅程助手與 ClaimMate 理賠有伴，每案都從被忽略的使用者與數據出發；曾獲全國金融科技校園創新創意競賽優等。
+- [忻桂宇（Ellie）｜安心練 Dry Run](https://nccufintechlab.tw/expo-2026/%E5%BF%BB%E6%A1%82%E5%AE%87/)：科技管理與智慧財產研究所。字放大了，長輩還是不敢按「轉帳」 在銀行 App 裡加入假錢練習模式，讓長輩反覆練轉帳、繳費與掃碼，並穿插防詐關卡，過關後家人收到進度通知。
+- [顏睿廷（Eric）｜GuardPay](https://nccufintechlab.tw/expo-2026/%E9%A1%8F%E7%9D%BF%E5%BB%B7/)：統計研究所。用統計與機器學習，守住每一筆營收 為中小企業設計的異常交易偵測系統，結合時間序列、迴歸分析與 Isolation Forest，找出可疑交易。
+- [張學誌（Johnny）｜DataTrust](https://nccufintechlab.tw/expo-2026/%E5%BC%B5%E5%AD%B8%E8%AA%8C/)：統計學系。銀行擁有大量數據，但真的能相信這些數據嗎？ 金融數據信任平台：MissingLens 找資料缺口，DataScore 做品質健檢，DecisionCheck 評估資料不完整對決策的影響。
+- [曾尉庭（Hunter）｜以系統解企業流程](https://nccufintechlab.tw/expo-2026/%E6%9B%BE%E5%B0%89%E5%BA%AD/)：會計學系。以系統解企業流程 會計 × AI 的實習成果，把覆核時間縮減 95～97%；另有 FloodWise、Finglossa 等作品，以及文化與行銷專案。
+
+### 跨域探索
+
+社群行銷自動化、AI 協作上線的網站、球隊管理平台與 AI 陪讀，金融科技之外的跨域作品。
+
+- [曾定甫（Dean）｜社群行銷與自動化](https://nccufintechlab.tw/expo-2026/%E6%9B%BE%E5%AE%9A%E7%94%AB/)：國際經營與貿易學系。把一篇貼文，變成 180 份報名 商院生涯大使、實驗室與國際研究社群的行銷經驗，把重複的社群工作交給自動化，報名人數提高到 2.25 倍。
+- [謝喆裕（Eddy）｜讓 AI 做對](https://nccufintechlab.tw/expo-2026/%E8%AC%9D%E5%96%86%E8%A3%95/)：財務管理學系。會用 AI 的人很多，我負責讓它做對 用捷運路線圖串起作品：兩個 AI 協作上線的網站、玉山 AI CUP 的 Agent 基金經理人，以及穩定幣跨境匯款的法規研究。
+- [藍永濬（Ricky）｜Team Court 球隊管理平台](https://nccufintechlab.tw/expo-2026/%E8%97%8D%E6%B0%B8%E6%BF%AC/)：統計研究所。把球隊的日常接起來 給學生與業餘球隊的免費平台，把比賽數據、戰術板與情蒐放在同一個地方，已在友誼賽實際使用。
+- [陳晏儀（Chloe）｜你的陪讀伴侶](https://nccufintechlab.tw/expo-2026/%E9%99%B3%E6%99%8F%E5%84%80/)：國際貿易學系。專心完，才有人陪你聊。 把 AI 角色聊天與互動敘事放進讀書計時器，專注達標才解鎖對話，並自動記錄完成了什麼。
+
+## 其他頁面
+
+- [關於我們](https://nccufintechlab.tw/about/)
+- [專案](https://nccufintechlab.tw/projects/)
+- [活動](https://nccufintechlab.tw/events/)
+- [2026 社團評鑑成果回顧](https://nccufintechlab.tw/review-2026/)
