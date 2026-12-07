@@ -42,6 +42,9 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: node scripts/pull-content.ts
+      - name: Restore public images from the live site (emergency mode only)
+        if: ${{ inputs.use_saved_content }}
+        run: node scripts/sync-public-media.ts
       - run: npm run typecheck
       - run: node scripts/check-internal-links.mjs
       - run: npm run test:unit
