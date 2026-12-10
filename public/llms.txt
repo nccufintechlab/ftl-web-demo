@@ -83,4 +83,3 @@ NeurIPS Agenthon 與玉山 AI CUP 的實戰、企業土地估值、散戶交易�
 - [關於我們](https://nccufintechlab.tw/about/)
 - [專案](https://nccufintechlab.tw/projects/)
 - [活動](https://nccufintechlab.tw/events/)
-- [2026 社團評鑑成果回顧](https://nccufintechlab.tw/review-2026/)

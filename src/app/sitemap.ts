@@ -10,7 +10,6 @@ const routes = ["", "/about", "/projects", "/insights", "/resources", "/events",
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...routes.map((route) => ({ url: `${origin}${route}/`, changeFrequency: "weekly" as const })),
-    { url: `${origin}/review-2026/`, changeFrequency: "monthly" as const },
     ...expoRoutes.map((route, i) => ({ url: `${origin}${route}`, changeFrequency: "weekly" as const, priority: i === 0 ? 0.9 : 0.6 })),
   ];
 }
