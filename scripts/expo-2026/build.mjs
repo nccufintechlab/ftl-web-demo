@@ -243,7 +243,6 @@ ${lanes[k].map((p) => `- [${p.name}${p.en ? `（${p.en}）` : ""}｜${p.project}
 - [關於我們](${ORIGIN}/about/)
 - [專案](${ORIGIN}/projects/)
 - [活動](${ORIGIN}/events/)
-- [2026 社團評鑑成果回顧](${ORIGIN}/review-2026/)
 `;
 writeFileSync(join(repo, "public/llms.txt"), llms);
 
