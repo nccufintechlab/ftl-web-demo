@@ -12,6 +12,9 @@ import { fileURLToPath } from "node:url";
 
 const repo = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const { zones, posters } = JSON.parse(readFileSync(join(repo, "scripts/expo-2026/posters.json"), "utf8"));
+// club: true 的是社團層級海報（社團計畫展區），沒有個人作者：不進成員名錄、不產生 Person 結構化資料，網址用 slug
+const members = posters.filter((p) => !p.club);
+const clubs = posters.filter((p) => p.club);
 
 const ORIGIN = "https://nccufintechlab.tw";
 const BASE = "/expo-2026/";
@@ -19,13 +22,13 @@ const PAGE = ORIGIN + BASE;
 const TITLE = "FTL Expo 2026｜政大金融科技創新實驗室 成果展";
 const LAB = "國立政治大學金融科技創新實驗室";
 const LAB_EN = "NCCU FinTech Innovation Lab";
-const DESC = `${LAB}（${LAB_EN}，政大金融科技創新實驗室）2026 年度成果展「連結未來 Connect Future」暨金融科技人才交流會線上展廳：${posters.length} 位成員的期末個人海報，涵蓋永續與數位資產、投資與資產分析、支付與信用、保險與風控、跨域探索五大展區。2026 年 12 月 9 日於台北方舟舉行。`;
+const DESC = `${LAB}（${LAB_EN}，政大金融科技創新實驗室）2026 年度成果展「連結未來 Connect Future」暨金融科技人才交流會線上展廳：${members.length} 位成員的期末個人海報，涵蓋永續與數位資產、投資與資產分析、支付與信用、保險與風控、跨域探索五大展區，另有 ${clubs.length} 張社團計畫海報。2026 年 12 月 9 日於台北方舟舉行。`;
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const thumb = (id, w) => `https://drive.google.com/thumbnail?id=${id}&sz=w${w}`;
 const pdf = (id) => `https://drive.google.com/file/d/${id}/view`;
 const zoneOf = Object.fromEntries(zones.map((z) => [z.id, z]));
-const slug = (p) => p.name; // 中文姓名當網址，例如 /expo-2026/方澤享/
+const slug = (p) => p.slug || p.name; // 中文姓名當網址，例如 /expo-2026/方澤享/；社團海報用 slug，例如 /expo-2026/finscon/
 const personUrl = (p) => PAGE + encodeURIComponent(slug(p)) + "/";
 const isNccu = (p) => !/^(陽明交大|清大|台大)/.test(p.dept);
 const json = (o) => JSON.stringify(o, null, 1).replace(/</g, "\\u003c");
@@ -61,7 +64,7 @@ const work = (p) => ({
   abstract: p.summary,
   genre: "學術海報",
   inLanguage: "zh-Hant-TW",
-  author: { "@id": personUrl(p) + "#person" },
+  author: p.club ? { "@id": ORG["@id"] } : { "@id": personUrl(p) + "#person" },
   publisher: { "@id": ORG["@id"] },
   url: personUrl(p),
   image: thumb(p.driveId, 1500),
@@ -84,7 +87,7 @@ const EVENT = {
   sponsor: { "@type": "Organization", name: "政大商學院金融科技研究中心", url: "https://www.ftrc.nccu.edu.tw/" },
   offers: { "@type": "Offer", url: "https://www.accupass.com/event/2611260605301250721080", availability: "https://schema.org/InStock", validFrom: "2026-11-26T00:00:00+08:00" },
   url: PAGE,
-  performer: posters.map((p) => ({ "@id": personUrl(p) + "#person" })),
+  performer: members.map((p) => ({ "@id": personUrl(p) + "#person" })),
 };
 
 // ---------- index.html ----------
@@ -99,7 +102,7 @@ const zonesHtml = zones
     return `<section class="zone band" id="${z.id}" style="--c:${z.c};--s:${s}deg;--e:${e}deg"><div class="wrap"><header class="zhead"><h2><span class="dial" aria-hidden="true"></span>${esc(z.name)}<span class="n">${lanes[k].length} 張海報</span></h2><p class="zintro">${esc(z.intro)}</p></header><div class="grid">\n${lanes[k].map(card).join("\n")}\n</div></div></section>`;
   })
   .join("\n");
-const dirHtml = `<section class="dir band" id="people" aria-labelledby="dirh"><div class="wrap"><h2 id="dirh">成員名錄</h2><p class="dirlead">${LAB}（${LAB_EN}）2026 年度成果展的 ${posters.length} 位海報作者，點名字可以看每個人的作品頁。</p><ul class="dirlist">${lanes.flat().map((p) => `<li><a href="${encodeURIComponent(slug(p))}/"><b>${esc(p.name)}</b>${p.en ? ` <i>${esc(p.en)}</i>` : ""}<span>${esc(p.project)}</span></a></li>`).join("")}</ul></div></section>`;
+const dirHtml = `<section class="dir band" id="people" aria-labelledby="dirh"><div class="wrap"><h2 id="dirh">成員名錄</h2><p class="dirlead">${LAB}（${LAB_EN}）2026 年度成果展的 ${members.length} 位海報作者，點名字可以看每個人的作品頁。</p><ul class="dirlist">${lanes.flat().filter((p) => !p.club).map((p) => `<li><a href="${encodeURIComponent(slug(p))}/"><b>${esc(p.name)}</b>${p.en ? ` <i>${esc(p.en)}</i>` : ""}<span>${esc(p.project)}</span></a></li>`).join("")}</ul></div></section>`;
 const chipsHtml = zones.map((z, k) => `<a class="chip" href="#${z.id}" data-z="${z.id}" style="--c:${z.c}"><span class="d"></span>${esc(z.name)}<span class="n">${lanes[k].length}</span></a>`).join("");
 const meta = (title, desc, url, image) => `<title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
@@ -113,7 +116,7 @@ const meta = (title, desc, url, image) => `<title>${esc(title)}</title>
 <meta property="og:image" content="${image}">
 <meta name="twitter:card" content="summary_large_image">`;
 const headHtml = `${meta(TITLE, DESC, PAGE, PAGE + "img/ftl-logo.png")}
-<meta name="keywords" content="政大金融科技創新實驗室,國立政治大學金融科技創新實驗室,NCCU FinTech Innovation Lab,政大金融科技,FTL Expo 2026,金融科技成果展,${posters.map((p) => p.name).join(",")}">
+<meta name="keywords" content="政大金融科技創新實驗室,國立政治大學金融科技創新實驗室,NCCU FinTech Innovation Lab,政大金融科技,FTL Expo 2026,金融科技成果展,${members.map((p) => p.name).join(",")},${clubs.map((p) => p.project).join(",")}">
 <script type="application/ld+json">
 ${json({ "@context": "https://schema.org", "@graph": [NCCU, ORG, EVENT, { "@type": "CollectionPage", "@id": PAGE + "#page", url: PAGE, name: TITLE, description: DESC, inLanguage: "zh-Hant-TW", about: { "@id": PAGE + "#event" }, publisher: { "@id": ORG["@id"] }, mainEntity: { "@type": "ItemList", numberOfItems: posters.length, itemListElement: lanes.flat().map((p, i) => ({ "@type": "ListItem", position: i + 1, name: `${p.name}｜${p.project}`, url: personUrl(p) })) } }] })}
 </script>`;
@@ -136,10 +139,12 @@ writeFileSync(ixPath, ix);
 // ---------- one page per member ----------
 const personPage = (p) => {
   const z = zoneOf[p.zone];
-  const title = `${p.name}${p.en ? ` ${p.en}` : ""}｜${p.project}｜FTL Expo 2026 政大金融科技創新實驗室`;
-  const desc = `${p.name}（${p.dept}）是${LAB}（${LAB_EN}）成員。FTL Expo 2026 成果展海報「${p.project}」：${p.title} ${p.summary}`;
+  const title = p.club ? `${p.project}｜${p.name}｜FTL Expo 2026 政大金融科技創新實驗室` : `${p.name}${p.en ? ` ${p.en}` : ""}｜${p.project}｜FTL Expo 2026 政大金融科技創新實驗室`;
+  const desc = p.club
+    ? `${LAB}（${LAB_EN}）社團計畫海報「${p.project}」，FTL Expo 2026 成果展展出：${p.title} ${p.summary}`
+    : `${p.name}（${p.dept}）是${LAB}（${LAB_EN}）成員。FTL Expo 2026 成果展海報「${p.project}」：${p.title} ${p.summary}`;
   const idx = posters.indexOf(p), prev = posters[(idx - 1 + posters.length) % posters.length], next = posters[(idx + 1) % posters.length];
-  const ld = { "@context": "https://schema.org", "@graph": [NCCU, ORG, person(p), work(p), { "@type": "ProfilePage", "@id": personUrl(p) + "#page", url: personUrl(p), name: title, inLanguage: "zh-Hant-TW", mainEntity: { "@id": personUrl(p) + "#person" }, isPartOf: { "@id": PAGE + "#page", url: PAGE }, breadcrumb: { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: LAB, item: ORIGIN + "/" }, { "@type": "ListItem", position: 2, name: "FTL Expo 2026", item: PAGE }, { "@type": "ListItem", position: 3, name: p.name, item: personUrl(p) }] } }] };
+  const ld = { "@context": "https://schema.org", "@graph": [NCCU, ORG, ...(p.club ? [] : [person(p)]), work(p), { "@type": p.club ? "WebPage" : "ProfilePage", "@id": personUrl(p) + "#page", url: personUrl(p), name: title, inLanguage: "zh-Hant-TW", mainEntity: { "@id": personUrl(p) + (p.club ? "#poster" : "#person") }, isPartOf: { "@id": PAGE + "#page", url: PAGE }, breadcrumb: { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: LAB, item: ORIGIN + "/" }, { "@type": "ListItem", position: 2, name: "FTL Expo 2026", item: PAGE }, { "@type": "ListItem", position: 3, name: p.club ? p.project : p.name, item: personUrl(p) }] } }] };
   return `<!DOCTYPE html>
 <html lang="zh-Hant-TW">
 <head>
@@ -178,20 +183,21 @@ nav.pn{display:flex;justify-content:space-between;gap:12px;margin-top:22px;font-
 </style>
 </head>
 <body>
-<header class="top"><a href="${ORIGIN}/"><b>${LAB}</b></a><span>›</span><a href="../">FTL Expo 2026 成果展</a><span>›</span><span>${esc(p.name)}</span></header>
+<header class="top"><a href="${ORIGIN}/"><b>${LAB}</b></a><span>›</span><a href="../">FTL Expo 2026 成果展</a><span>›</span><span>${esc(p.club ? p.project : p.name)}</span></header>
 <main>
 <a class="poster" href="${pdf(p.driveId)}"><img src="${thumb(p.driveId, 1000)}" alt="${esc(p.name)}的海報：${esc(p.title)}" width="1000" height="1414" referrerpolicy="no-referrer"></a>
 <article>
 <p class="zone"><i></i>${esc(z.name)}展區</p>
-<h1>${esc(p.name)}${p.en ? `<small>${esc(p.en)}</small>` : ""}</h1>
+${p.club ? `<h1>${esc(p.project)}</h1>
+<p class="dept">${esc(p.name)}・${esc(p.dept)}</p>` : `<h1>${esc(p.name)}${p.en ? `<small>${esc(p.en)}</small>` : ""}</h1>
 <p class="dept">${esc(p.dept)}・${LAB}成員</p>
-<h2>${esc(p.project)}</h2>
+<h2>${esc(p.project)}</h2>`}
 <p class="q">${esc(p.title)}</p>
 <p>${esc(p.summary)}</p>
 ${p.points ? `<ul>${p.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
 <div class="btns"><a class="btn red" href="${pdf(p.driveId)}">開啟海報 PDF</a><a class="btn" href="../#${p.code.toLowerCase()}">在線上展廳查看</a></div>
 <p class="about">這張海報是${LAB}（${LAB_EN}）2026 年度成果展「連結未來 Connect Future」暨金融科技人才交流會的展出作品。成果展於 2026 年 12 月 9 日在台北方舟舉行，由政大金融科技創新實驗室與臺灣區塊鏈愛好者協會共同主辦，政大商學院金融科技研究中心指導。<a href="../">看全部 ${posters.length} 張海報</a>。</p>
-<nav class="pn" aria-label="其他成員"><a href="../${encodeURIComponent(slug(prev))}/">← ${esc(prev.name)}｜${esc(prev.project)}</a><a href="../${encodeURIComponent(slug(next))}/">${esc(next.name)}｜${esc(next.project)} →</a></nav>
+<nav class="pn" aria-label="其他海報"><a href="../${encodeURIComponent(slug(prev))}/">← ${esc(prev.name)}｜${esc(prev.project)}</a><a href="../${encodeURIComponent(slug(next))}/">${esc(next.name)}｜${esc(next.project)} →</a></nav>
 </article>
 </main>
 </body>
@@ -226,7 +232,7 @@ const llms = `# ${LAB}（${LAB_EN}）
 - 地點：N24 台北方舟 1F（台北市南港區市民大道七段 100 號）
 - 主辦：政大金融科技創新實驗室；共同主辦：臺灣區塊鏈愛好者協會；指導單位：政大商學院金融科技研究中心
 - 報名：https://www.accupass.com/event/2611260605301250721080
-- 展出 ${posters.length} 位成員的期末個人海報，分為五大展區。
+- 展出 ${members.length} 位成員的期末個人海報，分為五大展區，另有 ${clubs.length} 張社團計畫海報。
 
 ${zones
   .map(
@@ -250,4 +256,4 @@ writeFileSync(join(repo, "public/llms.txt"), llms);
 // ---------- routes for sitemap.ts ----------
 mkdirSync(join(repo, "src/data"), { recursive: true });
 writeFileSync(join(repo, "src/data/expo-2026-routes.json"), JSON.stringify([BASE, ...posters.map((p) => BASE + encodeURIComponent(slug(p)) + "/")], null, 1) + "\n");
-console.log(`expo-2026: index + ${posters.length} member pages + llms.txt + sitemap routes`);
+console.log(`expo-2026: index + ${posters.length} poster pages + llms.txt + sitemap routes`);
