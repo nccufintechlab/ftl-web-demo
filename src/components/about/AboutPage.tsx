@@ -2,6 +2,7 @@ import { withBasePath } from "@/lib/site-data";
 import { SitePageShell } from "@/components/layout/SitePageShell";
 import { MembershipTabs } from "@/components/about/MembershipTabs";
 import { leadership, membership } from "@/lib/content";
+import { faqJsonLd, identityFaq, jsonLdScript } from "@/lib/seo";
 
 function Icon({ name }: { name: string }) {
   return (
@@ -105,11 +106,13 @@ export function AboutPage() {
 
         <section className="section--tight section section--alt" id="faq">
           <div className="wrap">
+            {/* 頁面上看得到的問答和這份 FAQPage 結構化資料要一致，Google 才會採用 */}
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdScript(faqJsonLd(membership.faq)) }} />
             <div className="sec-head reveal reveal--fade">
               <h2 className="h1" data-en="FAQ" suppressHydrationWarning>常見問題</h2>
             </div>
             <div className="faq" data-stagger>
-              {membership.faq.map(([q, a, qEn, aEn]) => (
+              {[...identityFaq, ...membership.faq].map(([q, a, qEn, aEn]) => (
                 <details className="faq__item card reveal" key={q}>
                   <summary className="faq__q"><span data-en={qEn} suppressHydrationWarning>{q}</span><Icon name="chevron-right" /></summary>
                   <p className="card__body" data-en={aEn} suppressHydrationWarning>{a}</p>

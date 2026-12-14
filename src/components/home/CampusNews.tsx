@@ -1,6 +1,43 @@
 import { withBasePath } from "@/lib/site-data";
 
-const news = [
+type NewsItem = {
+  id: string;
+  date: string;
+  href: string;
+  /** 沒填就是政大校園新聞 */
+  source?: string;
+  sourceEn?: string;
+  title: string;
+  titleEn: string;
+  summary: string;
+  summaryEn: string;
+  image: string | null;
+  height: number;
+  alt: string;
+  credit: string;
+  creditEn: string;
+  poster: boolean;
+};
+
+const news: NewsItem[] = [
+  {
+    id: "ctee-20261210",
+    date: "2026-12-10",
+    href: "https://www.ctee.com.tw/news/20261210702040-431204",
+    source: "工商時報",
+    sourceEn: "Commercial Times",
+    title: "政大學生自組金融科技實驗室，宣布籌辦國際學生年會 FINSCON",
+    titleEn: "NCCU students' FinTech lab announces FINSCON, an international student conference",
+    summary: "12/9「連結未來」成果發表會吸引超過 120 位學生與業界人士，校長李蔡彥出席；社團宣布將藉政大百年籌辦 FINSCON，邀請新加坡與美國學生團隊來台交流。",
+    summaryEn: "The Connect Future expo on 9 December drew more than 120 students and industry guests, with NCCU President Tsai-Yen Li attending. The lab announced FINSCON, a student FinTech conference for NCCU's centennial that will host teams from Singapore and the US.",
+    // 媒體照片版權屬原報社，這張卡不放照片
+    image: null,
+    height: 0,
+    alt: "",
+    credit: "",
+    creditEn: "",
+    poster: false,
+  },
   {
     id: "24260",
     date: "2026-10-27",
@@ -103,16 +140,20 @@ export function CampusNews() {
         <div className="grid grid-2">
           {news.map((item) => (
             <article className="card campus-news" key={item.id}>
-              <figure className="campus-news__figure">
-                {/* eslint-disable-next-line @next/next/no-img-element -- 靜態匯出使用社團提供給政大新聞的照片 */}
-                <img src={withBasePath(item.image)} alt={item.alt} width="400" height={item.height} style={item.poster ? { objectFit: "contain" } : undefined} loading="lazy" />
-                <figcaption data-en={item.creditEn} suppressHydrationWarning>{item.credit}</figcaption>
-              </figure>
-              <p className="campus-news__meta"><span data-en="NCCU News" suppressHydrationWarning>政大校園新聞</span><time dateTime={item.date}>{item.date.replaceAll("-", ".")}</time></p>
+              {item.image ? (
+                <figure className="campus-news__figure">
+                  {/* eslint-disable-next-line @next/next/no-img-element -- 靜態匯出使用社團提供給政大新聞的照片 */}
+                  <img src={withBasePath(item.image)} alt={item.alt} width="400" height={item.height} style={item.poster ? { objectFit: "contain" } : undefined} loading="lazy" />
+                  <figcaption data-en={item.creditEn} suppressHydrationWarning>{item.credit}</figcaption>
+                </figure>
+              ) : (
+                <div className="campus-news__press" aria-hidden="true"><span data-en={item.sourceEn} suppressHydrationWarning>{item.source}</span></div>
+              )}
+              <p className="campus-news__meta"><span data-en={item.sourceEn ?? "NCCU News"} suppressHydrationWarning>{item.source ?? "政大校園新聞"}</span><time dateTime={item.date}>{item.date.replaceAll("-", ".")}</time></p>
               <h3 className="h3" data-en={item.titleEn} suppressHydrationWarning>{item.title}</h3>
               <p className="card__body" data-en={item.summaryEn} suppressHydrationWarning>{item.summary}</p>
               <a className="link-arrow" href={item.href} target="_blank" rel="noopener noreferrer">
-                <span data-en="Read on NCCU (Chinese)" suppressHydrationWarning>閱讀政大原文</span>
+                <span data-en={item.source ? "Read the article (Chinese)" : "Read on NCCU (Chinese)"} suppressHydrationWarning>{item.source ? "閱讀原文" : "閱讀政大原文"}</span>
                 <svg className="icon" aria-hidden="true"><use href="#i-arrow-up-right" /></svg>
               </a>
             </article>

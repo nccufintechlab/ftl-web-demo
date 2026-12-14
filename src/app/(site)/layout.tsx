@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { organizationJsonLd, jsonLdScript } from "@/lib/seo";
 
 const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? "").replace(/\/$/, "");
 const siteUrl = "https://nccufintechlab.tw";
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
     default: "政大金融科技創新實驗室",
     template: "%s ｜ 政大金融科技創新實驗室",
   },
-  description: "政大第一個 FinTech 學術社團。金融 × 科技 × 產學 × 實作：業界講座、實務工作坊、英語讀書會、FinTech 週報。",
+  description: "政大金融科技創新實驗室（NCCU FinTech Innovation Lab, FTL）是國立政治大學學生自組的金融科技社團，由政大商學院金融科技研究中心指導。業界講座、實作工作坊、全英文讀書會與年度成果展。",
   robots: { index: true, follow: true },
   openGraph: {
     type: "website",
@@ -33,10 +34,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         {/* 英文模式：在第一次繪製前先把頁面藏起來（規則直接內嵌，不等外部 CSS），等 body 尾端的翻譯腳本換完字再顯示 */}
         <style dangerouslySetInnerHTML={{ __html: "html.lang-pending body{visibility:hidden}" }} />
         <script dangerouslySetInnerHTML={{ __html: "try{if(localStorage.getItem('ftl-lang')==='en')document.documentElement.classList.add('lang-pending')}catch(e){}" }} />
+        {/* 社團身分的結構化資料：讓 Google 與 AI 認得「政大金融科技創新實驗室」是誰，並和政大金融科技研究中心分開 */}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdScript(organizationJsonLd) }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Huninn&family=IBM+Plex+Mono:wght@400;500&display=swap" />
-        <link rel="stylesheet" href={`${basePath}/assets/v6.css?v=20261008-news`} />
+        <link rel="stylesheet" href={`${basePath}/assets/v6.css?v=20261214-press`} />
       </head>
       <body>
         {children}
