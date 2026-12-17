@@ -30,12 +30,12 @@ const news: NewsItem[] = [
     titleEn: "NCCU students' FinTech lab announces FINSCON, an international student conference",
     summary: "12/9「連結未來」成果發表會吸引超過 120 位學生與業界人士，校長李蔡彥出席；社團宣布將藉政大百年籌辦 FINSCON，邀請新加坡與美國學生團隊來台交流。",
     summaryEn: "The Connect Future expo on 9 December drew more than 120 students and industry guests, with NCCU President Tsai-Yen Li attending. The lab announced FINSCON, a student FinTech conference for NCCU's centennial that will host teams from Singapore and the US.",
-    // 媒體照片版權屬原報社，這張卡不放照片
-    image: null,
-    height: 0,
-    alt: "",
-    credit: "",
-    creditEn: "",
+    // 報社照片版權屬原報社，這裡用社團自己拍的成果發表會大合照
+    image: "/assets/news/expo-2026-group.jpg",
+    height: 204,
+    alt: "12/9「連結未來」成果發表會社員與來賓大合照",
+    credit: "照片：政大金融科技創新實驗室",
+    creditEn: "Photo: NCCU FinTech Innovation Lab",
     poster: false,
   },
   {
