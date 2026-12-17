@@ -2,6 +2,7 @@ import { SitePageShell } from "@/components/layout/SitePageShell";
 import { WeekCalendar } from "@/components/home/WeekCalendar";
 import { LogoDraw } from "@/components/visual/LogoDraw";
 import { CampusNews } from "@/components/home/CampusNews";
+import { PhotoStory } from "./PhotoStory";
 import { partners, projectDecks, weekly } from "@/lib/content";
 import { ProjectsEmpty } from "@/components/projects/ProjectsEmpty";
 import { withBasePath } from "@/lib/site-data";
@@ -83,6 +84,8 @@ export function HomePage() {
             </div>
           </div>
         </section>
+
+        <PhotoStory />
 
         <section className="section section--alt" id="schedule">
           <div className="wrap">

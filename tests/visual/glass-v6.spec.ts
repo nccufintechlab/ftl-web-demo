@@ -39,12 +39,10 @@ test.describe("glass-v6 homepage", () => {
     await expect(week).toHaveAttribute("data-week-start", "9/21");
     await expect(week.locator(".week__day")).toHaveCount(7);
     await expect(week.locator(".week__day--today .week__head .num")).toHaveText("9/24");
-    // 9/21 錄取公布、9/23 講座 都落在這一週
-    await expect(week.locator(".week__items li")).toContainText(["公布專案生結果", "AI 時代商業模式創新"]);
-    // 上一週：書審截止與週末面試的標籤要講清楚是什麼
+    // 9/23 講座落在這一週（招募時程已換成 115-2，不再出現在 9 月）
+    await expect(week.locator(".week__items li")).toContainText(["AI 時代商業模式創新"]);
     await week.locator("[data-week-nav=prev]").click();
     await expect(week).toHaveAttribute("data-week-start", "9/14");
-    await expect(week.locator(".week__items li")).toContainText(["書審填寫截止", "公布書審結果並確認面試時間", "晚上面試", "晚上面試"]);
     await week.locator("[data-week-nav=next]").click();
     await expect(week).toHaveAttribute("data-week-start", "9/21");
 
@@ -80,7 +78,7 @@ test.describe("glass-v6 homepage", () => {
     await expect(tabs).toHaveAttribute("data-membership", "auditor");
     await expect(tabs.locator(".tstep")).toHaveCount(0);
     await expect(tabs.locator(".tiers")).toHaveCount(0);
-    await expect(tabs.locator("#payment h3")).toContainText("1,500");
+    await expect(tabs.locator("#payment h3")).toContainText("1,800");
   });
 
   test("events filter works and a session opens its details", async ({ page }) => {

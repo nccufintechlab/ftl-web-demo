@@ -13,9 +13,10 @@ const YEAR = 2026;
 const DAY_NAMES = ["一", "二", "三", "四", "五", "六", "日"];
 const DAY_NAMES_EN = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
+// 學年從 8 月開始：1–7 月的日期屬於下一個年度（例如第 2 學期的 3/3）
 function parseMonthDay(mmdd: string) {
   const [m, d] = mmdd.split("/").map(Number);
-  return new Date(YEAR, m - 1, d);
+  return new Date(m < 8 ? YEAR + 1 : YEAR, m - 1, d);
 }
 
 function sameDay(a: Date, b: Date) {
@@ -40,11 +41,14 @@ function buildItems(): Array<{ date: Date; item: DayItem }> {
   for (const step of membership.timeline) {
     const [start, end] = step.date.split("–").map((s) => s.trim());
     const from = parseMonthDay(start);
+    // 「2 月初」這類還沒定日子的步驟不放進週曆
+    if (Number.isNaN(from.getTime())) continue;
     if (!end) {
       out.push({ date: from, item: { label: step.zh, labelEn: step.en, kind: "招募", kindEn: "Recruitment", tagClass: "tag tag--ok" } });
       continue;
     }
     const to = parseMonthDay(end);
+    if (Number.isNaN(to.getTime())) continue;
     // 拿掉開頭的括號註記（「（六、日）晚上面試」→「晚上面試」）
     const short = step.zh.replace(/^（.*?）/, "");
     const days = Math.round((to.getTime() - from.getTime()) / 86400000) + 1;

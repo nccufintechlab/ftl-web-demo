@@ -39,9 +39,9 @@ export const identityFaq: [string, string, string, string][] = [
   ],
   [
     "怎麼加入政大金融科技創新實驗室？",
-    "專案生經書面審查與面試錄取，社費 3,000 元，全勤可領回 2,000 元；旁聽生免書審、隨時可以入社，社費 1,500 元。招募消息會公布在官網與 Instagram @nccufintechlab。",
+    "2027 年春季學期起，專案生經書面審查與面試錄取，社費 4,000 元，全勤退還 2,000 元，出席獎勵金也可折抵下學期社費；本期專案生留任再繳 2,000 元。旁聽生免書審、隨時可以入社，社費 1,800 元。專案生招募在開學前一週開始，消息會公布在官網與 Instagram @nccufintechlab。",
     "How do I join FTL?",
-    "Project members are admitted through written screening and an interview and pay NT$3,000, with NT$2,000 returned for full attendance. Auditing members skip screening, can join any time and pay NT$1,500. Recruitment news is posted on the website and on Instagram @nccufintechlab.",
+    "From spring 2027, project members are admitted through written screening and an interview and pay NT$4,000, with NT$2,000 returned for full attendance; the attendance reward can also be applied to the next semester's fee, and current project members who stay on pay a further NT$2,000. Auditing members skip screening, can join any time and pay NT$1,800. Project member recruiting opens the week before term; news is posted on the website and on Instagram @nccufintechlab.",
   ],
 ];
 
