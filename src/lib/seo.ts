@@ -12,6 +12,7 @@ export const LAB_EN = "NCCU FinTech Innovation Lab";
 // 校方或外部對本社團的報導，AI 判斷可信度時最看重這種第三方來源
 export const pressCoverage = [
   { title: "政大學生自組金融科技實驗室 宣布將籌辦國際學生年會 FINSCON 拚產學接軌", date: "2026-12-10", url: "https://www.ctee.com.tw/news/20261210702040-431204", publisher: "工商時報" },
+  { title: "邁向無形金融與AI變現時代　台灣IBM諮詢合夥人陳昌裕於政大FTL揭密轉型實戰", date: "2026-12-04", url: "https://www.nccu.edu.tw/p/405-1000-24722,c87.php?Lang=zh-tw", publisher: "國立政治大學" },
   { title: "接軌華爾街機構級區塊鏈！政大 FTL 引領青年探索 Web3 新藍海", date: "2026-10-27", url: "https://www.nccu.edu.tw/p/405-1000-24260,c87.php?Lang=zh-tw", publisher: "國立政治大學" },
   { title: "政大金融科技創新實驗室AI實作工作坊 學生3小時推產品上線", date: "2026-10-16", url: "https://www.nccu.edu.tw/p/405-1000-24154,c87.php?Lang=zh-tw", publisher: "國立政治大學" },
   { title: "金融科技創新實驗室談永續金融　林庠序：善用金融驅動永續發展", date: "2026-10-16", url: "https://www.nccu.edu.tw/p/406-1000-24166,r131.php?Lang=zh-tw", publisher: "國立政治大學" },

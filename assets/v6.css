@@ -772,3 +772,14 @@ html:not([lang="en"]) .lang-en-only{ display:none }
   .photo-story__grid{ grid-template-columns:1fr }
   .photo-story__next{ flex-direction:column; align-items:flex-start; gap:var(--s3); padding:var(--s5) }
 }
+
+/* ---- 我們是誰：卡片上方放社團照片，圖示壓在照片下緣 ---- */
+.format{ overflow:hidden }
+.format__photo{ display:block; position:relative; margin:calc(-1 * var(--s5)) calc(-1 * var(--s5)) 0; aspect-ratio:4/3; background:var(--paper-2); overflow:hidden }
+.format__photo img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform 600ms var(--ease) }
+.format:hover .format__photo img{ transform:scale(1.05) }
+.format__photo + .ios-row__icon{ margin-top:-28px; position:relative; z-index:1; box-shadow:0 0 0 4px var(--card) }
+@media (max-width:640px){
+  .format__photo{ grid-column:1 / -1; aspect-ratio:16/9; margin-bottom:var(--s3) }
+  .format__photo + .ios-row__icon{ margin-top:0; grid-row:2 / span 3 }
+}

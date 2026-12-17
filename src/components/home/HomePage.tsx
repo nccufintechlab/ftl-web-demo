@@ -27,11 +27,11 @@ const channels = [
 // 五張卡用同一個句型：「你會得到什麼」（粗體一句）＋「怎麼得到」（一句）。
 // 順序照一個學期的學習路徑：先聽（講座）→ 動手（工作坊）→ 讀與說（讀書會）→ 做出成果（專案）→ 認識人（交流）。
 const formats = [
-  { icon: "users", zh: "講座", en: "Lectures", getZh: "產業第一手洞察", getEn: "First-hand industry insight", bodyZh: "本學期五位來自不同領域的業界講者，講他們正在解決的問題與判斷的依據。", bodyEn: "Five industry speakers this semester, each from a different sector, on the problems they are solving and how they decide.", href: "/events/#lectures" },
-  { icon: "layers", zh: "工作坊", en: "Workshops", getZh: "構想到原型的實作力", getEn: "Concept-to-prototype execution", bodyZh: "三場實作，從痛點拆解到原型、提案與簡報；每一場結束時，手上都有一個做出來的成品。", bodyEn: "Three hands-on sessions, from pain points to prototype, proposal and pitch; you leave each one with something built.", href: "/events/#workshops" },
-  { icon: "book", zh: "英語讀書會", en: "English reading club", getZh: "專業領域的英語溝通力", getEn: "Professional English communication", bodyZh: "兩本金融科技的書，全程英文導讀與討論，把課堂上學到的東西用英文講出來。", bodyEn: "Two FinTech books, presented and discussed entirely in English, so what you learn in class becomes something you can say.", href: "/events/#reading" },
-  { icon: "rocket", zh: "專案", en: "Projects", getZh: "可納入履歷的實作成果", getEn: "Portfolio-ready deliverables", bodyZh: "把講座聽到的與工作坊做過的組合起來，與不同科系的社員組隊，完成一個能放進履歷、公開展示的專案。", bodyEn: "Combine what you heard in lectures and built in workshops: team up across departments and finish a project you can put on a résumé and show in public.", href: "/projects/" },
-  { icon: "sparkle", zh: "交流", en: "Networking", getZh: "業界與校友人脈", getEn: "Industry and alumni network", bodyZh: "校友 networking 會、雞尾酒會與學期聚餐，認識已經在業界的校友、業師，和跟你一起做專案的人。", bodyEn: "Alumni networking, a cocktail party and semester dinners: meet alumni already in the industry, mentors, and the people you build with.", href: "/events/#calendar" },
+  { icon: "users", zh: "講座", en: "Lectures", getZh: "產業第一手洞察", getEn: "First-hand industry insight", bodyZh: "本學期五位來自不同領域的業界講者，講他們正在解決的問題與判斷的依據。", bodyEn: "Five industry speakers this semester, each from a different sector, on the problems they are solving and how they decide.", href: "/events/#lectures", photo: "/assets/photos/ibm-chen.jpg", photoAlt: "台灣 IBM 諮詢合夥人陳昌裕在社課演講" },
+  { icon: "layers", zh: "工作坊", en: "Workshops", getZh: "構想到原型的實作力", getEn: "Concept-to-prototype execution", bodyZh: "三場實作，從痛點拆解到原型、提案與簡報；每一場結束時，手上都有一個做出來的成品。", bodyEn: "Three hands-on sessions, from pain points to prototype, proposal and pitch; you leave each one with something built.", href: "/events/#workshops", photo: "/assets/photos/workshop.jpg", photoAlt: "10/7 AI 實作工作坊的社員大合照" },
+  { icon: "book", zh: "英語讀書會", en: "English reading club", getZh: "專業領域的英語溝通力", getEn: "Professional English communication", bodyZh: "兩本金融科技的書，全程英文導讀與討論，把課堂上學到的東西用英文講出來。", bodyEn: "Two FinTech books, presented and discussed entirely in English, so what you learn in class becomes something you can say.", href: "/events/#reading", photo: "/assets/news/nexus-reading.jpg", photoAlt: "Nexus 英語讀書會，本地生與國際生邊吃披薩邊討論" },
+  { icon: "rocket", zh: "專案", en: "Projects", getZh: "可納入履歷的實作成果", getEn: "Portfolio-ready deliverables", bodyZh: "把講座聽到的與工作坊做過的組合起來，與不同科系的社員組隊，完成一個能放進履歷、公開展示的專案。", bodyEn: "Combine what you heard in lectures and built in workshops: team up across departments and finish a project you can put on a résumé and show in public.", href: "/projects/", photo: "/assets/photos/poster.jpg", photoAlt: "專案生在成果展海報前向業界來賓說明" },
+  { icon: "sparkle", zh: "交流", en: "Networking", getZh: "業界與校友人脈", getEn: "Industry and alumni network", bodyZh: "校友 networking 會、雞尾酒會與學期聚餐，認識已經在業界的校友、業師，和跟你一起做專案的人。", bodyEn: "Alumni networking, a cocktail party and semester dinners: meet alumni already in the industry, mentors, and the people you build with.", href: "/events/#calendar", photo: "/assets/photos/expo-stairs.jpg", photoAlt: "12/9 成果展社員與來賓在台北方舟階梯合影" },
 ];
 
 // 首頁順序：這是誰 → 做什麼 → 本週 → 最新週報 → 專案 → 合作對象 → 聯絡。每段都是摘要，細節在內頁。
@@ -75,6 +75,7 @@ export function HomePage() {
             <div className="formats" data-stagger>
               {formats.map((f) => (
                 <a className="card format reveal reveal--rise" href={withBasePath(f.href)} key={f.zh}>
+                  <span className="format__photo"><img src={withBasePath(f.photo)} alt={f.photoAlt} loading="lazy" /></span>
                   <span className="ios-row__icon"><Icon name={f.icon} /></span>
                   <h3 className="h3" data-en={f.en} suppressHydrationWarning>{f.zh}</h3>
                   <p className="format__get grad-text" data-en={f.getEn} suppressHydrationWarning>{f.getZh}</p>
