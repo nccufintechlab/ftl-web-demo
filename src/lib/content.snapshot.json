@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:06:35.765Z",
+  "generatedAt": "2026-12-17T03:15:45.977Z",
   "semester": {
     "code": "115-1",
     "range": "2026.09 – 2026.12",
@@ -14,18 +14,18 @@
       {
         "name": "專案生",
         "en": "Project member",
-        "fee": "3,000 元／學期",
-        "feeEn": "NT$3,000 / semester",
+        "fee": "4,000 元／學期",
+        "feeEn": "NT$4,000 / semester",
         "how": "書面審查＋團體面試",
         "howEn": "Written screening + group interview",
-        "perks": "全部社課與交流活動、社課資源（簡報、錄影、閱讀材料）、LINE Bot 與 Discord 社群。適用出席獎勵金。",
-        "perksEn": "All sessions and socials, session materials (slides, recordings, readings), LINE Bot and Discord. Eligible for the attendance reward."
+        "perks": "全部社課與交流活動、社課資源（簡報、錄影、閱讀材料）、LINE Bot 與 Discord 社群。適用出席獎勵金，獎勵金也可折抵下學期社費；本期專案生留任只需再繳 2,000 元。",
+        "perksEn": "All sessions and socials, session materials (slides, recordings, readings), LINE Bot and Discord. Eligible for the attendance reward, which can also be applied to next semester's fee; current project members who stay on pay a further NT$2,000."
       },
       {
         "name": "旁聽生",
         "en": "Auditor",
-        "fee": "1,500 元／學期",
-        "feeEn": "NT$1,500 / semester",
+        "fee": "1,800 元／學期",
+        "feeEn": "NT$1,800 / semester",
         "how": "免書審，LINE Bot 隨時繳費入社",
         "howEn": "No screening; join any time by paying through the LINE Bot",
         "perks": "旁聽生資格與權益範圍另行公告；不適用出席獎勵金。",
@@ -34,33 +34,33 @@
     ],
     "timeline": [
       {
-        "date": "09/07 – 09/17",
-        "zh": "書審填寫",
-        "en": "Applications",
+        "date": "12/16",
+        "zh": "本期專案生確定留任（再繳 2,000 元）",
+        "en": "Current project members confirm they are staying (pay a further NT$2,000)",
+        "done": true
+      },
+      {
+        "date": "2 月初",
+        "zh": "開學前一週開放新專案生書審",
+        "en": "Applications open the week before term",
         "done": false
       },
       {
-        "date": "09/18",
-        "zh": "公布書審結果並確認面試時間",
-        "en": "Screening results; confirm interview slot",
+        "date": "2 月中",
+        "zh": "團體面試，時間另行公告",
+        "en": "Group interviews; dates to be announced",
         "done": false
       },
       {
-        "date": "09/19 – 09/20",
-        "zh": "（六、日）晚上面試",
-        "en": "Interviews, Sat–Sun evening",
-        "done": false
-      },
-      {
-        "date": "09/21",
-        "zh": "公布專案生結果",
-        "en": "Project-member results",
+        "date": "3/3",
+        "zh": "第一堂社師課前公布專案生名單",
+        "en": "Project members announced before the first speaker session",
         "done": false
       }
     ],
     "reward": {
-      "headline": "入社 3,000，全勤領回 2,000。",
-      "headlineEn": "Pay NT$3,000; full attendance gets NT$2,000 back.",
+      "headline": "入社 4,000，全勤退還 2,000。",
+      "headlineEn": "Pay NT$4,000; full attendance gets NT$2,000 back.",
       "tiers": [
         [
           "11 堂（全勤）",
@@ -87,27 +87,27 @@
           "NT$0"
         ]
       ],
-      "countedSessions": "計入的 11 堂：5 場講座、3 場工作坊、2 場英語讀書會、1 場金融科技校友 Networking × 學期社員雞尾酒會。迎新、期中與期末聚餐不計入。",
-      "countedSessionsEn": "The 11 counted sessions: 5 lectures, 3 workshops, 2 English reading sessions and 1 combined FinTech alumni networking and semester members cocktail party. Welcome night and the two dinners do not count.",
+      "countedSessions": "115-2 預計計入開學工作坊與 10 堂業界社師課，共 11 堂；正式場次依 115-2 社費與出席獎勵金辦法公告。迎新與聚餐不計入。",
+      "countedSessionsEn": "For spring 2027 the opening workshop and 10 industry speaker sessions are expected to count, 11 in all; the official list follows the spring 2027 fee and attendance reward regulation. Welcome night and dinners do not count.",
       "attendance": "以 LINE Bot 當堂簽到為準。開始前 15 分鐘至開始後 30 分鐘內簽到都算出席；超過 30 分鐘不計。因病、面試、重要考試等不可抗力缺席，可事前申請補作業認列，每學期一次。",
       "attendanceEn": "Attendance is the LINE Bot check-in. Checking in from 15 minutes before to 30 minutes after the start counts; later does not. For illness, interviews or major exams you may apply in advance to make up with an assignment, once per semester.",
-      "payout": "12/10 雞尾酒會後結算並推播，12/10–12/12 異議期，12/18 前匯入登記帳戶。",
-      "payoutEn": "Settled and pushed after the 12/10 cocktail party; objections 12/10–12/12; transferred to your registered account by 12/18.",
+      "payout": "115-2 的結算與匯款時程另行公告。全勤專案生也可以把獎勵金折抵下學期社費。",
+      "payoutEn": "The spring 2027 settlement and transfer dates will be announced. Full-attendance project members can also apply the reward to next semester's fee.",
       "points": "另設積分獎金：學期積分第一名 4,000 元（由贊助款支出）。積分項目包含社課分享／提問、個人任務、專案里程碑、期末發表、活動協助等；每月 1 日 Bot 推播 Top 5。積分與出席獎勵金互不掛鉤。",
       "pointsEn": "A separate points prize: NT$4,000 for the top scorer of the semester (funded by sponsorship). Points come from sharing and questions in sessions, individual tasks, project milestones, the final presentation and event help; the Bot pushes the top 5 on the 1st of each month. Points do not affect the attendance reward."
     },
     "faq": [
       [
-        "社費 3,000 元包含什麼？",
-        "五場業界講座、三場工作坊、兩場英語讀書會，以及一場金融科技校友 Networking × 學期社員雞尾酒會。全勤者期末領回 2,000 元，實際負擔 1,000 元。",
-        "What does the NT$3,000 fee cover?",
-        "Five industry lectures, three workshops, two English reading sessions and one combined FinTech alumni networking and semester members cocktail party. Full attendance gets NT$2,000 back, so the net cost is NT$1,000."
+        "社費 4,000 元包含什麼？",
+        "開學工作坊與 10 堂業界社師課，加上跟業師一起做的專案。全勤者期末退還 2,000 元，實際負擔 2,000 元；獎勵金也可以折抵下學期社費。",
+        "What does the NT$4,000 fee cover?",
+        "The opening workshop, 10 industry speaker sessions and a project with an industry mentor. Full attendance gets NT$2,000 back, so the net cost is NT$2,000; the reward can also be applied to next semester's fee."
       ],
       [
         "缺一堂還算全勤嗎？",
-        "不算。11 堂全到才是全勤。不可抗力可以事前申請補作業認列，一學期一次。",
+        "不算。計入的場次全到才是全勤。不可抗力可以事前申請補作業認列，一學期一次。",
         "Does missing one session break full attendance?",
-        "Yes. Full attendance means all 11 sessions. For unavoidable absences you may apply in advance to make up with an assignment, once per semester."
+        "Yes. Full attendance means every counted session. For unavoidable absences you may apply in advance to make up with an assignment, once per semester."
       ],
       [
         "遲到算出席嗎？",
@@ -123,15 +123,15 @@
       ],
       [
         "中途退社會退費嗎？",
-        "依章程，自願離社不退社費，亦不發放獎勵金。",
+        "依社費相關辦法，自願離社不退社費，亦不發放獎勵金。",
         "Is the fee refunded if I leave?",
-        "No. Under the constitution, voluntary withdrawal is not refunded and no reward is paid."
+        "No. Under the fee regulation, voluntary withdrawal is not refunded and no reward is paid."
       ],
       [
         "旁聽生和專案生差在哪？",
-        "旁聽生免書審、隨時可繳費入社，1,500 元，不適用出席獎勵金；專案生需書審＋面試，3,000 元，適用出席獎勵金。",
+        "旁聽生免書審、隨時可繳費入社，1,800 元，不適用出席獎勵金；專案生需書審＋面試，4,000 元，適用出席獎勵金。",
         "Auditor vs. project member?",
-        "Auditors skip screening, can join any time for NT$1,500 and are not eligible for the reward; project members go through screening and an interview, pay NT$3,000 and are eligible."
+        "Auditors skip screening, can join any time for NT$1,800 and are not eligible for the reward; project members go through screening and an interview, pay NT$4,000 and are eligible."
       ]
     ],
     "payment": [
